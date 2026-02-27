@@ -173,7 +173,7 @@ function App() {
     {
       icon: Lightbulb,
       title: 'Data Engineering',
-      skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Cassandra', 'DynamoDB', 'Azure SQL', 'Amazon S3', 'ETL/ELT', 'Apache Airflow', 'dbt', 'Kafka', 'Hive', 'Apache Flink', 'Databricks', 'Snowflake', 'Docker', 'Kubernetes', 'Terraform', 'Power BI', 'Tableau', 'Git', 'CI/CD']
+      skills: ['PostgreSQL', 'MySQL', 'MongoDB', 'Cassandra', 'DynamoDB', 'Azure SQL', 'Amazon S3', 'ETL/ELT', 'Apache Airflow', 'dbt', ]
     }
   ];
 
